@@ -1,6 +1,6 @@
 
 Name       |git hub id          |MS|Marketplace
------------|--------------------|--|-------------------------------------------------------------------------------
+-----------|--------------------|---|-------------------------------------------------------------------------------
 Go         |@lukehoban          |x |https://marketplace.visualstudio.com/items?itemName=lukehoban.Go
 PowerShell |@daviwil @rkeithhill|x |https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell
 Debugger for Chrome|@roblourens	|x |https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome
