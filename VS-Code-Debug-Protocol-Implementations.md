@@ -1,6 +1,7 @@
 
 Name                                                                                      |git hub id          |Organization
 ------------------------------------------------------------------------------------------|--------------------|---
+[Node Debug](https://github.com/Microsoft/vscode-node-debug)                              |@weinand            |Microsoft
 [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)                |@gregg-miskelly     |Microsoft
 [Python](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python)         |@DonJayamanne       |  
 [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)|@roblourens|Microsoft 
