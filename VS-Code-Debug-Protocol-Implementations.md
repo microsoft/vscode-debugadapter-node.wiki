@@ -6,7 +6,7 @@ Name                                                                            
 [Python](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python)         |@DonJayamanne       |  
 [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)|@roblourens|Microsoft 
 [Go](https://marketplace.visualstudio.com/items?itemName=lukehoban.Go)                    |@lukehoban          |Microsoft 
-[PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)    |@daviwil @rkeithhill https://github.com/rkeithhill|Microsoft 
+[PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)    |@daviwil [@rkeithhill](https://github.com/rkeithhill)|Microsoft
 [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)           |                    |Microsoft
 [Php](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug)         |@felixfbecker       |  
 [React Native Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.vscode-react-native)|@MSLaguana|Microsoft 
