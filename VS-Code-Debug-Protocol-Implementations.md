@@ -17,7 +17,7 @@ Name                                                                            
 [Debug](https://marketplace.visualstudio.com/items?itemName=webfreak.debug)               |[@WebFreak001](https://github.com/WebFreak001)|
 [NativeScript](https://marketplace.visualstudio.com/items?itemName=Telerik.nativescript)  ||Telerik
 [Mock Debug](https://marketplace.visualstudio.com/items?itemName=andreweinand.mock-debug)|[@weinand](https://github.com/weinand)|Microsoft
-[Debugger for Edge](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-edge)||Microsoft
+[Debugger for Edge](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-edge)|[@andysterland](https://github.com/andysterland)|Microsoft
 [Debugger for Firefox](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-firefox-debug)|[@hbenl](https://github.com/hbenl)|
 [JSIRDebugger](https://marketplace.visualstudio.com/items?itemName=muji.jsirdebugger)     ||
 [Debugger for PhantomJS](https://marketplace.visualstudio.com/items?itemName=iradul.debugger-for-phantomjs)||
