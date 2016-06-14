@@ -7,7 +7,7 @@ Name                                                                            
 [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)|[@roblourens](https://github.com/roblourens)|Microsoft 
 [Go](https://marketplace.visualstudio.com/items?itemName=lukehoban.Go)                    |[@lukehoban](https://github.com/lukehoban)|Microsoft 
 [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)    |[@daviwil](https://github.com/daviwil) [@rkeithhill](https://github.com/rkeithhill)|Microsoft
-[C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)           ||Microsoft
+[C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)           |[@delmyers](https://github.com/delmyers)|Microsoft
 [Php](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug)         |[@felixfbecker](https://github.com/felixfbecker)|  
 [React Native Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.vscode-react-native)|[@MSLaguana](https://github.com/MSLaguana)|Microsoft 
 [Cordova Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.cordova-tools)|[@MSLaguana](https://github.com/MSLaguana)|Microsoft 
