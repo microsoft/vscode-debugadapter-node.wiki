@@ -1,6 +1,6 @@
 
-Name                                                                                      |git hub id          |Organization
-------------------------------------------------------------------------------------------|--------------------|---
+Name                                                                                      |git hub id          |Organization|Repository
+------------------------------------------------------------------------------------------|--------------------|---|
 [Node Debug](https://github.com/Microsoft/vscode-node-debug)                              |[@weinand](https://github.com/weinand) |Microsoft
 [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)                |[@gregg-miskelly](https://github.com/gregg-miskelly)|Microsoft
 [Python](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python)         |[@DonJayamanne](https://github.com/DonJayamanne)|  
