@@ -1,6 +1,6 @@
 Name                                                                                      |git hub id                                      |Organization |Repository
 ------------------------------------------------------------------------------------------|------------------------------------------------|-------------|----------
-[Node Debug](https://github.com/Microsoft/vscode-node-debug)                              |[@weinand](https://github.com/weinand)          |Microsoft    | https://github.com/Microsoft/vscode-node-debug
+[Node Debug](https://github.com/Microsoft/vscode-node-debug)                              |[@weinand](https://github.com/weinand)          |Microsoft    | [github](https://github.com/Microsoft/vscode-node-debug)
 [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)                |[@gregg-miskelly](https://github.com/gregg-miskelly)|Microsoft|
 [Python](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python)         |[@DonJayamanne](https://github.com/DonJayamanne)|             |
 [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)|[@roblourens](https://github.com/roblourens)|Microsoft 
@@ -11,11 +11,11 @@ Name                                                                            
 [React Native Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.vscode-react-native)|[@MSLaguana](https://github.com/MSLaguana)|Microsoft|
 [Cordova Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.cordova-tools)|[@MSLaguana](https://github.com/MSLaguana)     |Microsoft    |
 [Ruby](https://marketplace.visualstudio.com/items?itemName=rebornix.Ruby)                 |[@rebornix](https://github.com/rebornix)        |             |
-[Mono Debug](https://marketplace.visualstudio.com/items?itemName=ms-vscode.mono-debug)    |[@weinand](https://github.com/weinand)          |Microsoft    | https://github.com/Microsoft/vscode-mono-debug
+[Mono Debug](https://marketplace.visualstudio.com/items?itemName=ms-vscode.mono-debug)    |[@weinand](https://github.com/weinand)          |Microsoft    | [github](https://github.com/Microsoft/vscode-mono-debug)
 [Debugger for Unity](https://marketplace.visualstudio.com/items?itemName=Unity.unity-debug)|[@lukaszunity](https://github.com/lukaszunity) |Unity Technologies
 [Debug](https://marketplace.visualstudio.com/items?itemName=webfreak.debug)               |[@WebFreak001](https://github.com/WebFreak001)  |
 [NativeScript](https://marketplace.visualstudio.com/items?itemName=Telerik.nativescript)  |                                                |Telerik      |
-[Mock Debug](https://marketplace.visualstudio.com/items?itemName=andreweinand.mock-debug) |[@weinand](https://github.com/weinand)          |Microsoft    | https://github.com/Microsoft/vscode-mock-debug
+[Mock Debug](https://marketplace.visualstudio.com/items?itemName=andreweinand.mock-debug) |[@weinand](https://github.com/weinand)          |Microsoft    | [github](https://github.com/Microsoft/vscode-mock-debug)
 [Debugger for Edge](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-edge)|[@andysterland](https://github.com/andysterland)|Microsoft|
 [Debugger for Firefox](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-firefox-debug)|[@hbenl](https://github.com/hbenl)  |             |
 [JSIRDebugger](https://marketplace.visualstudio.com/items?itemName=muji.jsirdebugger)     |                                                |             |
@@ -24,5 +24,5 @@ Name                                                                            
 [Lua and Ravi 5.3 Debugger](https://marketplace.visualstudio.com/items?itemName=ravilang.ravi-debug)|                                      |             |
 [Haskell GHCi debug viewer Phoityne](https://marketplace.visualstudio.com/items?itemName=phoityne.phoityne-vscode)|                        |             |
 [LLDB Debugger](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)  |[@vadimcn](https://github.com/vadimcn)|         |             |
-[Duktape Debugger](https://marketplace.visualstudio.com/items?itemName=HaroldBrenes.duk-debug)|[@svaarala](https://github.com/svaarala)    |             | https://github.com/svaarala/duktape
+[Duktape Debugger](https://marketplace.visualstudio.com/items?itemName=HaroldBrenes.duk-debug)|[@svaarala](https://github.com/svaarala)    |             | [github](https://github.com/svaarala/duktape)
 
