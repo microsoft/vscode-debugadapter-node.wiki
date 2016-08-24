@@ -3,10 +3,10 @@ Name                                                                            
 [Node Debug](https://github.com/Microsoft/vscode-node-debug)                              |[@weinand](https://github.com/weinand)          |Microsoft    | [github](https://github.com/Microsoft/vscode-node-debug)
 [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)                |[@gregg-miskelly](https://github.com/gregg-miskelly)|Microsoft|
 [Python](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python)         |[@DonJayamanne](https://github.com/DonJayamanne)|             |
-[Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)|[@roblourens](https://github.com/roblourens)|Microsoft|[github](https://github.com/microsoft/vscode-chrome-debug/issues)
+[Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)|[@roblourens](https://github.com/roblourens)|Microsoft|[github](https://github.com/microsoft/vscode-chrome-debug)
 [Go](https://marketplace.visualstudio.com/items?itemName=lukehoban.Go)                    |[@lukehoban](https://github.com/lukehoban)      |Microsoft    |
 [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)    |[@daviwil](https://github.com/daviwil) [@rkeithhill](https://github.com/rkeithhill)|Microsoft|
-[C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)           |[@delmyers](https://github.com/delmyers)        |Microsoft    |
+[C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)           |[@delmyers](https://github.com/delmyers)        |Microsoft    |[github](https://github.com/Microsoft/vscppsamples)
 [Php](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug)         |[@felixfbecker](https://github.com/felixfbecker)|             |
 [React Native Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.vscode-react-native)|[@MSLaguana](https://github.com/MSLaguana)|Microsoft|
 [Cordova Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.cordova-tools)|[@MSLaguana](https://github.com/MSLaguana)     |Microsoft    |
