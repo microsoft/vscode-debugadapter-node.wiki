@@ -1,7 +1,7 @@
 Name                                                                                      |git hub id                                      |Organization |Repository
 ------------------------------------------------------------------------------------------|------------------------------------------------|-------------|----------
 [Node Debug](https://github.com/Microsoft/vscode-node-debug)                              |[@weinand](https://github.com/weinand)          |Microsoft    | [github](https://github.com/Microsoft/vscode-node-debug)
-[C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)                |[@gregg-miskelly](https://github.com/gregg-miskelly)|Microsoft|
+[C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)                |[@gregg-miskelly](https://github.com/gregg-miskelly)|Microsoft|[github](https://github.com/OmniSharp/omnisharp-vscode)
 [Python](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python)         |[@DonJayamanne](https://github.com/DonJayamanne)|             |
 [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)|[@roblourens](https://github.com/roblourens)|Microsoft|[github](https://github.com/microsoft/vscode-chrome-debug)
 [Go](https://marketplace.visualstudio.com/items?itemName=lukehoban.Go)                    |[@lukehoban](https://github.com/lukehoban)      |Microsoft    |
