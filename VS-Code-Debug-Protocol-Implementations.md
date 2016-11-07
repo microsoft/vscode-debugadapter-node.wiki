@@ -3,7 +3,7 @@ Name                                                                            
 [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)           |[@delmyers](https://github.com/delmyers)        |Microsoft    | [Microsoft/vscppsamples](https://github.com/Microsoft/vscppsamples)
 [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)                |[@gregg-miskelly](https://github.com/gregg-miskelly)|Microsoft| [OmniSharp/omnisharp-vscode](https://github.com/OmniSharp/omnisharp-vscode)
 [Cordova Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.cordova-tools)|[@MSLaguana](https://github.com/MSLaguana)     |Microsoft    |
-[Dart Code](https://marketplace.visualstudio.com/items?itemName=DanTup.dart-code)|[@DanTup](https://github.com/svaarala) [@devoncarew](https://github.com/devoncarew)|| [Dart-Code/Dart-Code](https://github.com/Dart-Code/Dart-Code)
+[Dart Code](https://marketplace.visualstudio.com/items?itemName=DanTup.dart-code)|[@DanTup](https://github.com/DanTup) [@devoncarew](https://github.com/devoncarew)|| [Dart-Code/Dart-Code](https://github.com/Dart-Code/Dart-Code)
 [Debug](https://marketplace.visualstudio.com/items?itemName=webfreak.debug)               |[@WebFreak001](https://github.com/WebFreak001)  |
 [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)|[@roblourens](https://github.com/roblourens)|Microsoft|[Microsoft/vscode-chrome-debug](https://github.com/microsoft/vscode-chrome-debug)
 [Debugger for Edge](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-edge)|[@andysterland](https://github.com/andysterland)|Microsoft|
