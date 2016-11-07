@@ -1,4 +1,4 @@
-Name                                                                                      |git hub id                                      |Organization |Repository
+Name                                                                                      |Github IDs                                      |Organization |Repository
 ------------------------------------------------------------------------------------------|------------------------------------------------|-------------|----------
 [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)           |[@delmyers](https://github.com/delmyers)        |Microsoft    | [Microsoft/vscppsamples](https://github.com/Microsoft/vscppsamples)
 [C#](https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp)                |[@gregg-miskelly](https://github.com/gregg-miskelly)|Microsoft| [OmniSharp/omnisharp-vscode](https://github.com/OmniSharp/omnisharp-vscode)
