@@ -25,3 +25,4 @@ Name                                                                            
 [Haskell GHCi debug viewer Phoityne](https://marketplace.visualstudio.com/items?itemName=phoityne.phoityne-vscode)|                        |             |
 [LLDB Debugger](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)  |[@vadimcn](https://github.com/vadimcn)|         |             |
 [Duktape Debugger](https://marketplace.visualstudio.com/items?itemName=HaroldBrenes.duk-debug)|[@svaarala](https://github.com/svaarala)    |             | [svaarala/duktape](https://github.com/svaarala/duktape)
+[Dart Code](https://marketplace.visualstudio.com/items?itemName=HaroldBrenes.duk-debug)|[@DanTup](https://github.com/svaarala) [@devoncarew](https://github.com/devoncarew)|| [Dart-Code/Dart-Code](https://github.com/Dart-Code/Dart-Code)
