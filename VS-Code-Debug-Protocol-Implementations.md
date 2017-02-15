@@ -12,7 +12,7 @@ Name                                                                            
 [Debugger for Unity](https://marketplace.visualstudio.com/items?itemName=Unity.unity-debug)|[@lukaszunity](https://github.com/lukaszunity) |Unity Technologies
 [Duktape Debugger](https://marketplace.visualstudio.com/items?itemName=HaroldBrenes.duk-debug)|[@svaarala](https://github.com/svaarala)    |             | [svaarala/duktape](https://github.com/svaarala/duktape)
 [Firefox Remote Debug](https://marketplace.visualstudio.com/items?itemName=yurydelendik.firefox-debug)|                                    |             |
-[Go](https://marketplace.visualstudio.com/items?itemName=lukehoban.Go)                    |[@lukehoban](https://github.com/lukehoban)      |Microsoft    |
+[Go](https://marketplace.visualstudio.com/items?itemName=lukehoban.Go)                    |[@ramya-rao-a](https://github.com/ramya-rao-a)      |Microsoft    |
 [Haskell GHCi debug viewer Phoityne](https://marketplace.visualstudio.com/items?itemName=phoityne.phoityne-vscode)|                        |             |
 [JSIRDebugger](https://marketplace.visualstudio.com/items?itemName=muji.jsirdebugger)     |                                                |             |
 [LLDB Debugger](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)  |[@vadimcn](https://github.com/vadimcn)|         |             |
