@@ -24,5 +24,5 @@ Name                                                                            
 [Php](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug)         |[@felixfbecker](https://github.com/felixfbecker)|             |
 [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)    |[@daviwil](https://github.com/daviwil) [@rkeithhill](https://github.com/rkeithhill) |Microsoft|
 [Python](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python)         |[@DonJayamanne](https://github.com/DonJayamanne)|             |
-[React Native Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.vscode-react-native)|[@MSLaguana](https://github.com/MSLaguana)|Microsoft|
+[React Native Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.vscode-react-native)|[@MSLaguana](https://github.com/MSLaguana)|Microsoft|[Microsoft/vscode-react-native](https://github.com/Microsoft/vscode-react-native/issues)
 [Ruby](https://marketplace.visualstudio.com/items?itemName=rebornix.Ruby)                 |[@rebornix](https://github.com/rebornix)        |             |
