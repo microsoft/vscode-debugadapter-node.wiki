@@ -14,6 +14,7 @@ Name                                                                            
 [Firefox Remote Debug](https://marketplace.visualstudio.com/items?itemName=yurydelendik.firefox-debug)|                                    |             |
 [Go](https://marketplace.visualstudio.com/items?itemName=lukehoban.Go)                    |[@ramya-rao-a](https://github.com/ramya-rao-a)      |Microsoft    |
 [Haskell GHCi debug viewer Phoityne](https://marketplace.visualstudio.com/items?itemName=phoityne.phoityne-vscode)|                        |             |
+[Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-debug)| Microsoft                        |             |
 [JSIRDebugger](https://marketplace.visualstudio.com/items?itemName=muji.jsirdebugger)     |                                                |             |
 [LLDB Debugger](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)  |[@vadimcn](https://github.com/vadimcn)|         |             |
 [Lua and Ravi 5.3 Debugger](https://marketplace.visualstudio.com/items?itemName=ravilang.ravi-debug)|                                      |             |
