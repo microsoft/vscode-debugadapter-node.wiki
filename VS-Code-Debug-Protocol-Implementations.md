@@ -24,6 +24,6 @@ Name                                                                            
 [Node Debug](https://github.com/Microsoft/vscode-node-debug)                              |[@weinand](https://github.com/weinand)          |Microsoft    | [Microsoft/vscode-node-debug](https://github.com/Microsoft/vscode-node-debug)
 [Php](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug)         |[@felixfbecker](https://github.com/felixfbecker)|             |
 [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)    |[@daviwil](https://github.com/daviwil) [@rkeithhill](https://github.com/rkeithhill) |Microsoft|
-[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)         |[@DonJayamanne](https://github.com/DonJayamanne)|Microsoft|
+[Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)         |[@DonJayamanne](https://github.com/DonJayamanne)|Microsoft|[Microsoft/vscode-python](https://github.com/Microsoft/vscode-python)
 [React Native Tools](https://marketplace.visualstudio.com/items?itemName=vsmobile.vscode-react-native)|[@MSLaguana](https://github.com/MSLaguana)|Microsoft|[Microsoft/vscode-react-native](https://github.com/Microsoft/vscode-react-native/issues)
 [Ruby](https://marketplace.visualstudio.com/items?itemName=rebornix.Ruby)                 |[@rebornix](https://github.com/rebornix)        |             |
